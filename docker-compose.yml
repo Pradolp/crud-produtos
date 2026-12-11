@@ -1,0 +1,19 @@
+services:
+    postgres:
+        image: postgres:17
+        volumes:
+          - postgres_data:/var/lib/postgresql/data
+        environment:
+          POSTGRES_DB: mydatabase
+          POSTGRES_USER: user
+          POSTGRES_PASSWORD: password
+        networks:
+          - mynetwork
+    #backend:
+    #frontend:
+
+volumes: 
+    postgres_data:
+
+networks:
+    mynetwork:
