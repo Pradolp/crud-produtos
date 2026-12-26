@@ -1,7 +1,15 @@
-from pydantic import BaseModel, PositiveFloat, EmailStr, ConfigDict, field_validator, Field
-from enum import Enum
-from datetime import datetime   
+from datetime import datetime
+from enum import Enum  # noqa: F401
 from typing import Optional
+
+from pydantic import (
+    BaseModel,
+    ConfigDict,
+    EmailStr,
+    Field,  # noqa: F401
+    PositiveFloat,
+    field_validator,  # noqa: F401
+)
 
 
 class ProductBase(BaseModel):
@@ -11,8 +19,10 @@ class ProductBase(BaseModel):
     categoria: str
     email_fornecedor: EmailStr
 
+
 class ProductCreate(ProductBase):
     pass
+
 
 class ProductResponse(ProductBase):
     id: int
@@ -20,9 +30,10 @@ class ProductResponse(ProductBase):
 
     model_config = ConfigDict(from_attributes=True)
 
+
 class ProductUpdate(BaseModel):
-    name: Optional[str] = None
-    description: Optional[str] = None
-    price: Optional[PositiveFloat] = None
-    categoria: Optional[str] = None
-    email_fornecedor: Optional[EmailStr] = None
+    name: Optional[str] = None  # noqa: UP045
+    description: Optional[str] = None  # noqa: UP045
+    price: Optional[PositiveFloat] = None  # noqa: UP045
+    categoria: Optional[str] = None  # noqa: UP045
+    email_fornecedor: Optional[EmailStr] = None  # noqa: UP045
