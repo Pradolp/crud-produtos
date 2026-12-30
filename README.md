@@ -194,7 +194,6 @@ O `id` e o `created_at` são gerados automaticamente pelo banco.
 │   ├── app.py             # interface em Streamlit
 │   ├── .streamlit/
 │   │   └── config.toml    # cores do tema
-│   ├── logo.png
 │   ├── requirements.txt
 │   └── Dockerfile
 ├── docker-compose.yml     # orquestra os 3 serviços
