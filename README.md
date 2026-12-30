@@ -264,6 +264,3 @@ As credenciais do banco (`user` / `password`) estão escritas diretamente no `do
 
 ---
 
-<p align="center">
-  Feito com 💙 por <a href="https://github.com/Pradolp">Lucas</a> durante a <b>Jornada de Dados</b>
-</p>
