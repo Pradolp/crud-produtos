@@ -24,7 +24,17 @@ services:
         - postgres
       networks:
         - mynetwork
-    #frontend:
+
+    frontend:
+      build:
+        context: ./frontend
+        dockerfile: Dockerfile
+      ports:
+        - "8501:8501"
+      depends_on:
+        - backend
+      networks:
+        - mynetwork
 
 volumes: 
     postgres_data:
