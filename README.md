@@ -97,8 +97,8 @@ Você só precisa de duas coisas instaladas:
 **1. Clone o repositório**
 
 ```bash
-git clone https://github.com/Pradolp/crud-teste.git
-cd crud-teste
+git clone https://github.com/Pradolp/crud-produtos-fastapi.git
+cd crud-produtos-fastapi
 ```
 
 **2. Suba os containers**
