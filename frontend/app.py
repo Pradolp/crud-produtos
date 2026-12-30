@@ -4,8 +4,6 @@ import streamlit as st
 
 st.set_page_config(layout="wide")
 
-st.image("logo.png", width=200)
-
 st.title("Gerenciamento de Produtos")
 
 
